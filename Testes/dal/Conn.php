@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Dal;
+namespace Testes\dal;
 
 use PDO;
 use PDOException;

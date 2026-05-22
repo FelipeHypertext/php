@@ -1,7 +1,7 @@
 <?php
-namespace App\View;
+namespace Testes\View;
 
-use App\Model\Cliente;
+use Testes\Model\Cliente;
 
 class clienteView{
     public static function listar($clientes, ?int $deletar = null): void {

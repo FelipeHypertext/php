@@ -1,8 +1,8 @@
 <?php
-namespace App\Dal;
+namespace Testes\dal;
 
-use App\Dal\Conn;
-use App\Model\Cliente;
+use Testes\Dal\Conn;
+use Testes\Model\Cliente;
 use Exception;
 use PDO;
 use PDOException;

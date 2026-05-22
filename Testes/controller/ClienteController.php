@@ -1,10 +1,10 @@
 <?php
-namespace App\Controller;
+namespace Testes\controller;
 
-use App\Util\Functions as Util;
-use App\Model\Cliente;
-use App\Dal\ClienteDao;
-use App\View\clienteView;
+use Testes\Util\Functions as Util;
+use Testes\Model\Cliente;
+use Testes\Dal\ClienteDao;
+use Testes\View\clienteView;
 
 use \Exception;
 

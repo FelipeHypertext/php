@@ -1,5 +1,5 @@
 <?php
-namespace App\Model;
+namespace Testes\model;
 
 class Cliente{
     private ?int $id;
@@ -45,7 +45,7 @@ class Cliente{
     }
 
     public function setDdd(int $ddd): void {
-        if ($ddd < 10 && $ddd > 99 ) {
+        if ($ddd < 10 || $ddd > 99 ) {
             throw new \InvalidArgumentException("O DDD precisa ser válido");
         }
         $this->ddd = $ddd;

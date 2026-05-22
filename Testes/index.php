@@ -1,9 +1,9 @@
 <?php
 declare(strict_types=1);
-namespace App;
+namespace Testes;
 
 require_once "./Autoload.php";
-use App\Controller\clienteController as Cliente;
+use Testes\controller\ClienteController as Cliente;
 
 ?>
 <!DOCTYPE HTML>

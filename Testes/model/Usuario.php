@@ -1,5 +1,5 @@
 <?php
-namespace App\Model;
+namespace Testes\model;
 
 class Usuario{
     private int $id;
